@@ -1,9 +1,10 @@
 import pandas as pd
 from newsapi import NewsApiClient
 from textblob import TextBlob
+import os
 
-# 🔑 Replace with your API key
-NEWS_API_KEY = "257a94bb06b14a3a8e25797a17b79fe8"
+# Load API key from environment variables
+NEWS_API_KEY = os.getenv("NEWS_API_KEY")
 
 newsapi = NewsApiClient(api_key=NEWS_API_KEY)
 
